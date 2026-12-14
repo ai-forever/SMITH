@@ -6,11 +6,13 @@
 
 **SMITH-v1** is based on [**GigaChat 3.1 Lightning**](https://huggingface.co/ai-sage/GigaChat3.1-10B-A1.8B-bf16), a mixture-of-experts model with 10B total parameters and 1.8B active parameters. The BF16 serving configuration allocates **31.2 GiB of GPU memory** for a maximum context of **262,144 tokens**, including the KV cache.
 
+**NOTE:** Use SMITH with the [official SMITH harness](https://github.com/ai-forever/SMITH/tree/main) for the matching release, as performance is not guaranteed with other integrations.
+
 ## News
 
-🔥 2026-11-28: [\[link\]](https://huggingface.co/ai-forever/SMITH-Exp/tree/v1) **SMITH-v1** updates the retrieval checkpoint. Standalone Agent Recall@10 rose by 14.13 percentage points on BrowseComp-Plus and 7.75 points on TRuST on the shared evaluation cohorts. See [Metrics](#metrics) for standalone and routed retrieval results.
+🔥 2026-11-28: **SMITH-v1** ([model weights](https://huggingface.co/ai-forever/SMITH-Exp/tree/v1) · [harness](https://github.com/ai-forever/SMITH/tree/v1)) updates the retrieval checkpoint. Standalone Agent Recall@10 rose by 14.13 percentage points on BrowseComp-Plus and 7.75 points on TRuST on the shared evaluation cohorts. See [Metrics](#metrics) for standalone and routed retrieval results.
 
-🎯 2026-09-17: [\[link\]](https://huggingface.co/ai-forever/SMITH-Exp/tree/exp) **SMITH-Exp** was released on R&D Day. The original checkpoint and card are preserved under the `exp` tag, with a [matching harness](https://github.com/ai-forever/SMITH/tree/exp).
+🎯 2026-09-17: **SMITH-Exp** ([model weights](https://huggingface.co/ai-forever/SMITH-Exp/tree/exp) · [harness](https://github.com/ai-forever/SMITH/tree/exp)) was released on R&D Day.
 
 ## Evaluation
 
