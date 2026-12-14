@@ -28,7 +28,7 @@ The paired pilot used the v4.3 prompt, the
 `custom_tool_strategy_corpus_ids_only` final response and v2 search
 observations. Both models used 25 allowed searches, at most 10 results per
 search, and no search countdown in the conversation. Serve the pinned weight
-revisions [SMITH-Exp](https://huggingface.co/ai-forever/SMITH-Exp/tree/d014aeb0b1d90b22d27ba9f7603894025c056640)
+revisions [SMITH-v1](https://huggingface.co/ai-forever/SMITH-v1/tree/d014aeb0b1d90b22d27ba9f7603894025c056640)
 and [DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/tree/8108c1f477ea07125394e8be834696f6f9b13cfe).
 
 ## Judge retrieved evidence

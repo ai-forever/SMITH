@@ -37,7 +37,7 @@
   },
   "models": {
     "smith": {
-      "model": "ai-forever/SMITH-Exp",
+      "model": "ai-forever/SMITH-v1",
       "revision": "d014aeb0b1d90b22d27ba9f7603894025c056640"
     },
     "deepseek": {

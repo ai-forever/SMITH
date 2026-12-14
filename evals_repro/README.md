@@ -56,7 +56,7 @@ The [SMITH-v1 release tag](https://github.com/ai-forever/SMITH/tree/v1) describe
 its citation-only protocol and visible search budget. The science pilots use
 v4.3 citation-only, up to 25 searches, at most 10 hits per search, temperature
 0, and a hidden remaining-search count. For those pilots use
-[SMITH-v1](https://huggingface.co/ai-forever/SMITH-Exp/tree/d014aeb0b1d90b22d27ba9f7603894025c056640)
+[SMITH-v1](https://huggingface.co/ai-forever/SMITH-v1/tree/d014aeb0b1d90b22d27ba9f7603894025c056640)
 and [DeepSeek V4.1 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/tree/8108c1f477ea07125394e8be834696f6f9b13cfe)
 at the revisions given in the individual configs. Collapse question whitespace
 before model inference. For necessary-fact evaluation, follow the benchmark's
