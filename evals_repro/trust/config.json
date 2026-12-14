@@ -1,0 +1,59 @@
+{
+  "benchmark": "TRuST",
+  "split": "test",
+  "expected_questions": 324,
+  "expected_qrel_pairs": 1946,
+  "expected_passages": 2721219,
+  "source": {
+    "repo": "t-tech/TRuST",
+    "revision": "074a7ac05ddf2e79ac31f96e225c069057ff1095",
+    "qa": {
+      "file": "benchmark/data/trust_encrypted.jsonl",
+      "sha256": "8653dfdbf74ea36ff89aca605e9fdc163156d80203852ea57bbe805c0417de80"
+    },
+    "qrels": {
+      "file": "benchmark/data/topics-qrels/qrel_evidence.txt",
+      "sha256": "7a4a18ec4015ea7d547fde212278f316c40f8d9d6179f957ca90ee07bafe821c"
+    },
+    "corpus": [
+      {
+        "file": "benchmark/data/corpus/data_part_0.parquet",
+        "sha256": "e438726ccedebe6f1df7d453860cf4bbaae273d6bc49b925a131b33a29c87185"
+      },
+      {
+        "file": "benchmark/data/corpus/data_part_1.parquet",
+        "sha256": "0605e55554ad82ccd03e7d2943c37234c81122fa6fcf9afe409f21df50afbeed"
+      },
+      {
+        "file": "benchmark/data/corpus/data_part_2.parquet",
+        "sha256": "f606fbe5dcdb39924919cb85938b818f81ae2f1f7f80f00a18bb858ef8ca598d"
+      },
+      {
+        "file": "benchmark/data/corpus/data_part_3.parquet",
+        "sha256": "c03ce76af1102fe054299dd447ac2bad0f870c414d1d5d9fd8d723bf6682815d"
+      }
+    ]
+  },
+  "index": {
+    "model": "Qwen/Qwen3-Embedding-8B",
+    "revision": "1d8ad4ca9b3dd8059ad90a75d4983776a23d44af",
+    "dimension": 4096,
+    "rows": 2721219,
+    "metric": "inner_product",
+    "pooling": "last_token",
+    "normalize_query_embeddings": true,
+    "max_tokens": 4096,
+    "passage_mode": "rows",
+    "query_prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query\nQuery:",
+    "released_vectors": {
+      "repo": "t-tech/TRuST",
+      "revision": "074a7ac05ddf2e79ac31f96e225c069057ff1095",
+      "subdir": "benchmark/indexes/qwen3-embedding-8b",
+      "shards": 4
+    }
+  },
+  "scoring": {
+    "qrels": "evidence_docs",
+    "scoring_unit": "parent_document"
+  }
+}

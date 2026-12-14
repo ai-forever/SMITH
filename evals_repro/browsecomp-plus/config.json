@@ -1,0 +1,39 @@
+{
+  "dataset": "BrowseComp-Plus",
+  "variant": "full official test",
+  "questions": {
+    "repo": "Tevatron/browsecomp-plus",
+    "revision": "144cff8e35b5eaef7e526346aa60774a9deb941f",
+    "split": "test",
+    "shards": 6,
+    "rows": 830
+  },
+  "corpus": {
+    "repo": "Tevatron/browsecomp-plus-corpus",
+    "revision": "b27b02bc3e45511b8b82a13e6f90ce761df726f6",
+    "split": "train",
+    "shards": 7,
+    "rows": 100195
+  },
+  "index": {
+    "model": "Qwen/Qwen3-Embedding-8B",
+    "revision": "1d8ad4ca9b3dd8059ad90a75d4983776a23d44af",
+    "query_prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query\nQuery:",
+    "max_tokens": 4096,
+    "snippet_max_tokens": 512,
+    "dimension": 4096,
+    "rows": 100195,
+    "passage_mode": "rows",
+    "released_vectors": {
+      "repo": "Tevatron/browsecomp-plus-indexes",
+      "revision": "b3f37f70c33829eb09d04784a54277a31871fd63",
+      "subdir": "qwen3-embedding-8b",
+      "shards": 4
+    }
+  },
+  "primary_metric": {
+    "qrels": "evidence_docs",
+    "ranking": "agent_promoted",
+    "metric": "macro_recall_at_10"
+  }
+}

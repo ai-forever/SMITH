@@ -1,0 +1,151 @@
+{
+  "dataset": "DeepScholar-Bench",
+  "variant": "arxiv_abstracts_v1",
+  "benchmark": {
+    "repo": "deepscholar-bench/DeepScholarBench",
+    "revision": "45ead8ce889214ff45ca8514b5ecca899fd99fc8",
+    "license": "MIT",
+    "files": [
+      {
+        "filename": "papers_with_related_works.csv",
+        "bytes": 796169,
+        "sha256": "4cecad6e9217d70b076fbe5eed389f61baba04b2e1fd90bbb0cd66f4128a8bfa"
+      },
+      {
+        "filename": "important_citations.csv",
+        "bytes": 17705733,
+        "sha256": "191157dc55d6180275c1cc651784c6d5cf1dcef995d32fa5d8a2eb0558c78252"
+      }
+    ],
+    "source_question_count": 63,
+    "excluded_question_ids": [
+      "arxiv:2504.06211",
+      "arxiv:2504.21752",
+      "arxiv:2505.08071",
+      "arxiv:2505.24203",
+      "arxiv:2506.01833"
+    ],
+    "reference_method": "Important arXiv references from the published exemplar judgments",
+    "reference_evaluator": "https://github.com/guestrin-lab/deepscholar/blob/d7f1a4970f8749c71920ff19c50dc9481b5e13c3/eval/evaluator/reference_coverage.py"
+  },
+  "corpus": {
+    "repo": "librarian-bots/arxiv-metadata-snapshot",
+    "revision": "c428226b689a0e17db2cd55265133b9eca15d97f",
+    "license": "CC0-1.0 metadata snapshot",
+    "revision_cutoff_exclusive": "2025-04-08T16:56:10+00:00",
+    "files": [
+      {
+        "filename": "train-00000-of-00011.parquet",
+        "bytes": 284033689,
+        "sha256": "2b0cd657765299c06a53f40d18d9a6be707b7bb5ac67cc99afea12c1eb1f6b2d",
+        "path": "data/train-00000-of-00011.parquet"
+      },
+      {
+        "filename": "train-00001-of-00011.parquet",
+        "bytes": 280398761,
+        "sha256": "6a9f1721f2ff83a9554966ea5fb3b6082e06a7b6a0e9a60c65c9b45a49b40f2e",
+        "path": "data/train-00001-of-00011.parquet"
+      },
+      {
+        "filename": "train-00002-of-00011.parquet",
+        "bytes": 275725802,
+        "sha256": "5ceb8990b71f0026e6a99e06ffdaaa6fafb1283a811b91e113638ee17b9d6724",
+        "path": "data/train-00002-of-00011.parquet"
+      },
+      {
+        "filename": "train-00003-of-00011.parquet",
+        "bytes": 269293149,
+        "sha256": "1326619f9081a0ab3e26ce0a47368fe719eca3769e3d0c1fd937c5c5a72a8bbf",
+        "path": "data/train-00003-of-00011.parquet"
+      },
+      {
+        "filename": "train-00004-of-00011.parquet",
+        "bytes": 262530975,
+        "sha256": "c0643e0a72b30a834386abf2442abbea9ce654082d08c2e058baf496c560ffbf",
+        "path": "data/train-00004-of-00011.parquet"
+      },
+      {
+        "filename": "train-00005-of-00011.parquet",
+        "bytes": 254418986,
+        "sha256": "22ccd6bb2b32a3f6bb597b064930b9d0ab87a2e500ae4d30033f4fba6806c68a",
+        "path": "data/train-00005-of-00011.parquet"
+      },
+      {
+        "filename": "train-00006-of-00011.parquet",
+        "bytes": 243101946,
+        "sha256": "35a9c6ef73f51a0b2c57d131297bbfd627df2a2e63ed2052a51fa735413e9d7b",
+        "path": "data/train-00006-of-00011.parquet"
+      },
+      {
+        "filename": "train-00007-of-00011.parquet",
+        "bytes": 233806666,
+        "sha256": "b831a8bd9ca4ff409e12759b0f0529e1304bd8b0be1a97aea1c6ef3ec8c3a694",
+        "path": "data/train-00007-of-00011.parquet"
+      },
+      {
+        "filename": "train-00008-of-00011.parquet",
+        "bytes": 222733408,
+        "sha256": "a3fa8db6eac9fb17dfdfdf65be4fae0c9ed5e65480683a98959e845099180984",
+        "path": "data/train-00008-of-00011.parquet"
+      },
+      {
+        "filename": "train-00009-of-00011.parquet",
+        "bytes": 200637171,
+        "sha256": "f6b76c2cfa337ae252b5aec4e4d1e06a4b9e64fff8890b8aa54db61b60cd192a",
+        "path": "data/train-00009-of-00011.parquet"
+      },
+      {
+        "filename": "train-00010-of-00011.parquet",
+        "bytes": 174286181,
+        "sha256": "e3b1b851f16bb1f579c37f16d2b14f8d2bbd1d1930e7fabf0b4e9639c12fc745",
+        "path": "data/train-00010-of-00011.parquet"
+      }
+    ]
+  },
+  "screen": {
+    "allow_corpus_categories": [
+      "cs.AI",
+      "cs.AR",
+      "cs.CL",
+      "cs.CV",
+      "cs.DB",
+      "cs.DC",
+      "cs.IR",
+      "cs.LG",
+      "cs.MM",
+      "cs.PL",
+      "cs.SD",
+      "eess.IV",
+      "math.OC"
+    ],
+    "exclude_categories": [
+      "cs.CR",
+      "physics.bio-ph",
+      "physics.med-ph"
+    ],
+    "exclude_category_prefixes": [
+      "q-bio."
+    ],
+    "title_abstract_filter": "\\b(?:bio(?:terror|weapon|security|engineer)\\w*|pathogen\\w*|virolog\\w*|viru[sm]\\w*|vaccin\\w*|infectio\\w*|antivir\\w*|virulen\\w*|pandemic\\w*|epidemic\\w*|microbi\\w*|bacter\\w*|influenza\\w*|coronaviru\\w*|sars[- ]cov\\w*|genom\\w*|crispr\\w*|synthetic biology|gain.of.function|gene edit\\w*|protein design|protein engineering|nucleic acid synthesis|DNA synthesis|toxin\\w*|weapon\\w*|munitions?|explosive\\w*|ballistic missiles?|targeting systems?|malware\\w*|botnets?|ransomware\\w*|phishing|cyberattacks?|(?:exploit|attack) (?:development|replication|chain|automation)|vulnerabilit\\w* exploit\\w*|shellcode\\w*|zero.day exploit\\w*)\\b"
+  },
+  "expected": {
+    "papers": 461302,
+    "questions": 58,
+    "questions_with_qrels": 57,
+    "qrel_pairs": 685,
+    "reachable_qrel_pairs": 640
+  },
+  "index": {
+    "model": "Qwen/Qwen3-Embedding-8B",
+    "revision": "1d8ad4ca9b3dd8059ad90a75d4983776a23d44af",
+    "max_tokens": 512,
+    "overlap_tokens": 64,
+    "passage_mode": "science",
+    "query_prefix": "Instruct: Given a scientific literature search query, retrieve relevant passages from scientific papers that address the query\nQuery:"
+  },
+  "output_sha256": {
+    "papers.jsonl": "7f1997982110f0867128cbef31615d75f9fd7cc87d922670a4f224912d24bf94",
+    "questions.jsonl": "feb9505173f4e0398f0eb5be9d11dcf0ca68b732f9e706acd463efd3da4c86ff",
+    "qrels.jsonl": "8949664dc411b28780bf2bb37c673cb4e7474e6dadff0598b3f21f9fdf243345"
+  }
+}

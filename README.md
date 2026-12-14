@@ -13,6 +13,11 @@ downstream applications.
 Implementation and integration details are described in
 [`AGENTS.md`](AGENTS.md).
 
+## Evaluation recipes
+
+See [evaluation reproduction](evals_repro/README.md) for pinned benchmark sources,
+index preparation and relevance labels.
+
 ## License
 
 Licensed under the [Apache License 2.0](LICENSE).

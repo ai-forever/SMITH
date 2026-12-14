@@ -1,0 +1,46 @@
+{
+  "dataset": "ResearchQA",
+  "variant": "test/pre2022-atmosphere-cc-abstracts",
+  "questions": {
+    "url": "https://huggingface.co/datasets/realliyifei/ResearchQA/resolve/bf8a4cfef073ecfc0275c57acf8ca960e4dc79d6/test.json",
+    "sha256": "e097d241376f4bbd3a785b8c050c561a73f733bdf7e2de5939c4e014d5725bc1",
+    "ids": [
+      "174539437937579348-s7",
+      "174539437937479026-s31",
+      "174539437937524840-s2",
+      "174539437937579348-s8",
+      "174539437937579348-s2"
+    ]
+  },
+  "corpus": {
+    "papers": 18009,
+    "expected_passages": 22870,
+    "papers_jsonl_sha256": "7a4a3448ed7a00e6291a13a3a00961dabc0d622e94f07cde27b81d644a8c8944",
+    "lock": "corpus-lock.tsv.gz",
+    "lock_sha256": "cdd01441853cc190c713acd15265425da73bb62d62d1fc7d4b7914e963b8cc63",
+    "cutoff_inclusive": "2021-12-31",
+    "crossref_retrieved_at": "2026-12-14T12:56:38.508438Z",
+    "crossref_journal_issns": {
+      "1867-8548": 3638,
+      "1680-7324": 10583,
+      "1991-9603": 2259,
+      "1866-3516": 927,
+      "1942-2466": 343
+    },
+    "arxiv_papers": 259,
+    "arxiv_repo": "librarian-bots/arxiv-metadata-snapshot",
+    "arxiv_revision": "c428226b689a0e17db2cd55265133b9eca15d97f",
+    "arxiv_shards": 11
+  },
+  "index": {
+    "model": "Qwen/Qwen3-Embedding-8B",
+    "revision": "1d8ad4ca9b3dd8059ad90a75d4983776a23d44af",
+    "max_tokens": 512,
+    "overlap_tokens": 64,
+    "passage_mode": "science",
+    "query_prefix": "Instruct: Given a scientific literature search query, retrieve relevant passages from scientific papers that address the query\nQuery:"
+  },
+  "judge": "gpt-6.1-terra",
+  "facts_sha256": "d6a1f2014c0b4c64437257ede8189a4f773320a986db28dd8e668a6ceec79ee1",
+  "qrels_sha256": "00753483d003412524f6020cbde31e0a92f3fe83e3a4874f1ef5d9a77c21f899"
+}

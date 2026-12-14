@@ -1,0 +1,22 @@
+{
+  "dataset": "MuSiQue-300",
+  "source": {
+    "repo": "bdsaglam/musique",
+    "revision": "22873a405dd809893b22ada0b499299fb612d2df",
+    "validation": "musique_ans_v1.0_dev.jsonl",
+    "train": "musique_ans_v1.0_train.jsonl"
+  },
+  "topology_counts": {"2hop": 100, "3hop1": 75, "3hop2": 25, "4hop1": 50, "4hop2": 25, "4hop3": 25},
+  "train_row_stride": 4,
+  "expected_corpus_rows": 101958,
+  "expected_corpus_id_sha256": "564c3754671899333c4aa9d9353d4470fac73dda2e8a135f0ef51be2cffeec9c",
+  "expected_qrel_pairs": 900,
+  "index": {
+    "model": "Qwen/Qwen3-Embedding-4B",
+    "revision": "5cf2132abc99cad020ac570b19d031efec650f2b",
+    "dimension": 2560,
+    "max_tokens": 512,
+    "passage_mode": "rows",
+    "query_prefix": "Instruct: Given a web search query, retrieve relevant passages that answer the query\nQuery:"
+  }
+}
