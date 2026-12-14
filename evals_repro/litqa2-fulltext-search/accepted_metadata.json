@@ -1,0 +1,596 @@
+{
+  "PMC10001819": {
+    "title": "A Novel Combination of Sotorasib and Metformin Enhances Cytotoxicity and Apoptosis in KRAS-Mutated Non-Small Cell Lung Cancer Cell Lines through MAPK and P70S6K Inhibition.",
+    "topics": [
+      "cancer-targeted-therapy"
+    ]
+  },
+  "PMC10002846": {
+    "title": "Oxytocin neurons in the paraventricular nucleus of the hypothalamus circuit-dependently regulates social behavior, which malfunctions in BTBR mouse model of autism.",
+    "topics": [
+      "mouse-social-behavior"
+    ]
+  },
+  "PMC10007168": {
+    "title": "Efficacy of immune checkpoint inhibitors in patients with KRAS-mutant advanced non-small cell lung cancer: A retrospective analysis.",
+    "topics": [
+      "cancer-targeted-therapy"
+    ]
+  },
+  "PMC10045364": {
+    "title": "Licochalcone B Induces ROS-Dependent Apoptosis in Oxaliplatin-Resistant Colorectal Cancer Cells via p38/JNK MAPK Signaling.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC10071239": {
+    "title": "The transcription regulator ATF4 is a mediator of skeletal muscle aging.",
+    "topics": [
+      "skeletal-muscle-ageing"
+    ]
+  },
+  "PMC10071743": {
+    "title": "Downregulation of AC092894.1 promotes oxaliplatin resistance in colorectal cancer via the USP3/AR/RASGRP3 axis.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC10121050": {
+    "title": "The prelimbic cortex but not the anterior cingulate cortex plays an important role in social recognition and social investigation in mice.",
+    "topics": [
+      "mouse-social-behavior"
+    ]
+  },
+  "PMC10138196": {
+    "title": "Quercetin-Induced Glutathione Depletion Sensitizes Colorectal Cancer Cells to Oxaliplatin.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC10146842": {
+    "title": "Nobiletin Improves D-Galactose-Induced Aging Mice Skeletal Muscle Atrophy by Regulating Protein Homeostasis.",
+    "topics": [
+      "skeletal-muscle-ageing"
+    ]
+  },
+  "PMC10212707": {
+    "title": "SESN1 is a FOXO3 effector that counteracts human skeletal muscle ageing.",
+    "topics": [
+      "skeletal-muscle-ageing"
+    ]
+  },
+  "PMC10222429": {
+    "title": "MKX-AS1 Gene Expression Associated with Variation in Drug Response to Oxaliplatin and Clinical Outcomes in Colorectal Cancer Patients.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC10229070": {
+    "title": "Postnatal ethanol exposure impairs social behavior and operant extinction in the adult female mouse offspring.",
+    "topics": [
+      "mouse-social-behavior"
+    ]
+  },
+  "PMC10294951": {
+    "title": "Chronic Vitamin E Deficiency Dysregulates Purine, Phospholipid, and Amino Acid Metabolism in Aging Zebrafish Skeletal Muscle.",
+    "topics": [
+      "skeletal-muscle-ageing"
+    ]
+  },
+  "PMC10296394": {
+    "title": "KRAS and NRAS Translation Is Increased upon MEK Inhibitors-Induced Processing Bodies Dissolution.",
+    "topics": [
+      "cancer-targeted-therapy"
+    ]
+  },
+  "PMC10299222": {
+    "title": "Radiosensitizing Effects of Irinotecan versus Oxaliplatin Alone and in Combination with 5-Fluorouracil on Human Colorectal Cancer Cells.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC10457050": {
+    "title": "Natural aging and ovariectomy induces parallel phosphoproteomic alterations in skeletal muscle of female mice.",
+    "topics": [
+      "skeletal-muscle-ageing"
+    ]
+  },
+  "PMC10487623": {
+    "title": "Effects of Aging on Collagen in the Skeletal Muscle of Mice.",
+    "topics": [
+      "skeletal-muscle-ageing"
+    ]
+  },
+  "PMC10491145": {
+    "title": "Stimulation of median raphe terminals in dorsal CA2 reduces social investigation in male mice specifically investigating social stimulus of ovariectomized female mice.",
+    "topics": [
+      "mouse-social-behavior"
+    ]
+  },
+  "PMC10533821": {
+    "title": "Semi-natural housing rescues social behavior and reduces repetitive exploratory behavior of BTBR autistic-like mice.",
+    "topics": [
+      "mouse-social-behavior"
+    ]
+  },
+  "PMC10535808": {
+    "title": "Translational Pharmacokinetic/Pharmacodynamic Modeling and Simulation of Oxaliplatin and Irinotecan in Colorectal Cancer.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC10624369": {
+    "title": "Alteration of chromatin high-order conformation associated with oxaliplatin resistance acquisition in colorectal cancer cells.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC10630485": {
+    "title": "Real-time monitoring of the reaction of KRAS G12C mutant specific covalent inhibitor by in vitro and in-cell NMR spectroscopy.",
+    "topics": [
+      "cancer-targeted-therapy"
+    ]
+  },
+  "PMC10635421": {
+    "title": "Evaluating distinct KRAS subtypes as potential biomarkers for immune checkpoint inhibitor efficacy in lung adenocarcinoma.",
+    "topics": [
+      "cancer-targeted-therapy"
+    ]
+  },
+  "PMC10665337": {
+    "title": "Comparing patient reported abdominal pain between patients treated with oxaliplatin-based pressurized intraperitoneal aerosol chemotherapy (PIPAC-OX) and primary colorectal cancer surgery.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC10679924": {
+    "title": "The platinum coordination complex inhibits cell invasion-migration and epithelial-to-mesenchymal transition by altering the TGF-β-SMAD pathway in colorectal cancer.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC10698039": {
+    "title": "Maternal suboptimal selenium intake and low-level lead exposure affect offspring's microglial immune profile and its reactivity to a subsequent inflammatory hit.",
+    "topics": [
+      "mouse-neurodevelopment"
+    ]
+  },
+  "PMC10708263": {
+    "title": "Exercise and Caloric Restriction Exert Different Benefits on Skeletal Muscle Metabolism in Aging Condition.",
+    "topics": [
+      "skeletal-muscle-ageing"
+    ]
+  },
+  "PMC10709625": {
+    "title": "Downregulation of mitochondrial metabolism is a driver for fast skeletal muscle loss during mouse aging.",
+    "topics": [
+      "skeletal-muscle-ageing"
+    ]
+  },
+  "PMC10740860": {
+    "title": "Subcutaneous Infusion of DNA-Aptamer Raised against Advanced Glycation End Products Prevents Loss of Skeletal Muscle Mass and Strength in Accelerated-Aging Mice.",
+    "topics": [
+      "skeletal-muscle-ageing"
+    ]
+  },
+  "PMC10751576": {
+    "title": "Pituitary stalk interruption syndrome and liver cirrhosis associated with diabetes and an inactivating KCNJ11 gene mutation: a case report and literature review.",
+    "topics": [
+      "genetic-diabetes"
+    ]
+  },
+  "PMC10756129": {
+    "title": "lncRNA GPRC5D-AS1 as a ceRNA inhibits skeletal muscle aging by regulating miR-520d-5p.",
+    "topics": [
+      "skeletal-muscle-ageing"
+    ]
+  },
+  "PMC10778274": {
+    "title": "Imaging of Light-Enhanced Extracellular Vesicle-Mediated Delivery of Oxaliplatin to Colorectal Cancer Cells via Laser Ablation, Inductively Coupled Plasma Mass Spectrometry.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC10779042": {
+    "title": "Exogenous IL-17A Alleviates Social Behavior Deficits and Increases Neurogenesis in a Murine Model of Autism Spectrum Disorders.",
+    "topics": [
+      "mouse-social-behavior"
+    ]
+  },
+  "PMC10805542": {
+    "title": "Mice Recognise Mice in Neighbouring Rearing Cages and Change Their Social Behaviour.",
+    "topics": [
+      "mouse-social-behavior"
+    ]
+  },
+  "PMC10828472": {
+    "title": "Skeletal muscle myostatin mRNA expression is upregulated in aged human adults with excess adiposity but is not associated with insulin resistance and ageing.",
+    "topics": [
+      "skeletal-muscle-ageing"
+    ]
+  },
+  "PMC10837958": {
+    "title": "Study protocol: fish oil supplement in prevention of oxaliplatin-induced peripheral neuropathy in adjuvant colorectal cancer patients - a randomized controlled trial. (OxaNeuro).",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC10855062": {
+    "title": "Deep-Learning-Based Analysis Reveals a Social Behavior Deficit in Mice Exposed Prenatally to Nicotine.",
+    "topics": [
+      "mouse-social-behavior"
+    ]
+  },
+  "PMC10855984": {
+    "title": "Asynchronous Pattern of MAPKs' Activity during Aging of Different Tissues and of Distinct Types of Skeletal Muscle.",
+    "topics": [
+      "skeletal-muscle-ageing"
+    ]
+  },
+  "PMC10885695": {
+    "title": "ERBB2 (HER2) amplifications and co-occurring KRAS alterations in the circulating cell-free DNA of pancreatic ductal adenocarcinoma patients and response to HER2 inhibition.",
+    "topics": [
+      "cancer-targeted-therapy"
+    ]
+  },
+  "PMC10889203": {
+    "title": "Alterations in KIDINS220/ARMS Expression Impact Sensory Processing and Social Behavior in Adult Mice.",
+    "topics": [
+      "mouse-social-behavior"
+    ]
+  },
+  "PMC10897366": {
+    "title": "Concurrent inhibition of pBADS99 synergistically improves MEK inhibitor efficacy in KRAS(G12D)-mutant pancreatic ductal adenocarcinoma.",
+    "topics": [
+      "cancer-targeted-therapy"
+    ]
+  },
+  "PMC10915565": {
+    "title": "Decreased expression of H19/miR-675 ameliorates hypoxia-induced oxaliplatin resistance in colorectal cancer.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC10964497": {
+    "title": "Prospective virtual screening combined with bio-molecular simulation enabled identification of new inhibitors for the KRAS drug target.",
+    "topics": [
+      "cancer-targeted-therapy"
+    ]
+  },
+  "PMC10975070": {
+    "title": "Discovery of Novel Noncovalent KRAS G12D Inhibitors through Structure-Based Virtual Screening and Molecular Dynamics Simulations.",
+    "topics": [
+      "cancer-targeted-therapy"
+    ]
+  },
+  "PMC11048484": {
+    "title": "Mitochondrial Transplantation's Role in Rodent Skeletal Muscle Bioenergetics: Recharging the Engine of Aging.",
+    "topics": [
+      "skeletal-muscle-ageing"
+    ]
+  },
+  "PMC11077751": {
+    "title": "Temporal landscape and translational regulation of A-to-I RNA editing in mouse retina development.",
+    "topics": [
+      "retinal-development"
+    ]
+  },
+  "PMC11121703": {
+    "title": "PolyI:C Maternal Immune Activation on E9.5 Causes the Deregulation of Microglia and the Complement System in Mice, Leading to Decreased Synaptic Spine Density.",
+    "topics": [
+      "mouse-neurodevelopment"
+    ]
+  },
+  "PMC11166359": {
+    "title": "Autophagy gene expression in skeletal muscle of older individuals is associated with physical performance, muscle volume and mitochondrial function in the study of muscle, mobility and aging (SOMMA).",
+    "topics": [
+      "skeletal-muscle-ageing"
+    ]
+  },
+  "PMC11172716": {
+    "title": "Triple Blockade of Oncogenic RAS Signaling Using KRAS and MEK Inhibitors in Combination with Irradiation in Pancreatic Cancer.",
+    "topics": [
+      "cancer-targeted-therapy"
+    ]
+  },
+  "PMC11183214": {
+    "title": "First-line oxaliplatin-based chemotherapy and nivolumab for metastatic microsatellite-stable colorectal cancer-the randomised METIMMOX trial.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC11210231": {
+    "title": "APOA5 alleviates reactive oxygen species to promote oxaliplatin resistance in PIK3CA-mutated colorectal cancer.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC11230508": {
+    "title": "Acute Postnatal Inflammation Alters Adult Microglial Responses to LPS that Are Sex-, Region- and Timing of Postnatal Inflammation-Dependent.",
+    "topics": [
+      "mouse-neurodevelopment"
+    ]
+  },
+  "PMC11241065": {
+    "title": "Cancerous Conditions Accelerate the Aging of Skeletal Muscle via Mitochondrial DNA Damage.",
+    "topics": [
+      "skeletal-muscle-ageing"
+    ]
+  },
+  "PMC11273932": {
+    "title": "Activation of p38 and JNK by ROS Contributes to Deoxybouvardin-Mediated Intrinsic Apoptosis in Oxaliplatin-Sensitive and -Resistant Colorectal Cancer Cells.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC11312288": {
+    "title": "Absence of Aquaporin-4 (AQP4) Prolongs the Presence of a CD11c+ Microglial Population during Postnatal Corpus Callosum Development.",
+    "topics": [
+      "mouse-neurodevelopment"
+    ]
+  },
+  "PMC11353564": {
+    "title": "Canine Histiocytic and Hemophagocytic Histiocytic Sarcomas Display KRAS and Extensive PTPN11/SHP2 Mutations and Respond In Vitro to MEK Inhibition by Cobimetinib.",
+    "topics": [
+      "cancer-targeted-therapy"
+    ]
+  },
+  "PMC11387170": {
+    "title": "A real-world pharmacovigilance study of KRAS G12C mutation inhibitors based on the food and drug administration adverse event reporting system.",
+    "topics": [
+      "cancer-targeted-therapy"
+    ]
+  },
+  "PMC11397042": {
+    "title": "Effect of Lactational Low-Protein Diet on Skeletal Muscle during Adulthood and Ageing in Male and Female Mouse Offspring.",
+    "topics": [
+      "skeletal-muscle-ageing"
+    ]
+  },
+  "PMC11403434": {
+    "title": "Deep learning-based scoring method of the three-chamber social behaviour test in a mouse model of alcohol intoxication. A comparative analysis of DeepLabCut, commercial automatic tracking and manual scoring.",
+    "topics": [
+      "mouse-social-behavior"
+    ]
+  },
+  "PMC11450110": {
+    "title": "Relationship between aging and excess body fat with markers of inflammation, skeletal muscle mass and strength in Mexican community-dwelling people.",
+    "topics": [
+      "skeletal-muscle-ageing"
+    ]
+  },
+  "PMC11793007": {
+    "title": "Targeting KRAS-mutant pancreatic cancer through simultaneous inhibition of KRAS, MEK, and JAK2.",
+    "topics": [
+      "cancer-targeted-therapy"
+    ]
+  },
+  "PMC11919149": {
+    "title": "Modelling Skeletal Muscle Ageing and Repair In Vitro.",
+    "topics": [
+      "skeletal-muscle-ageing"
+    ]
+  },
+  "PMC11979060": {
+    "title": "Resistance training suppresses accumulation of senescent fibro-adipogenic progenitors and senescence-associated secretory phenotype in aging rat skeletal muscle.",
+    "topics": [
+      "skeletal-muscle-ageing"
+    ]
+  },
+  "PMC8791220": {
+    "title": "Different phases of aging in mouse old skeletal muscle.",
+    "topics": [
+      "skeletal-muscle-ageing"
+    ]
+  },
+  "PMC8833894": {
+    "title": "Comparison of Colorectal Cancer Stem Cells and Oxaliplatin-Resistant Cells Unveils Functional Similarities.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC8844434": {
+    "title": "Aldehyde Dehydrogenase 2 Family Member (ALDH2) Is a Therapeutic Index for Oxaliplatin Response on Colorectal Cancer Therapy with Dysfunction p53.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC8854729": {
+    "title": "Concomitant KRAS mutations attenuate sensitivity of non-small cell lung cancer cells to KRAS G12C inhibition.",
+    "topics": [
+      "cancer-targeted-therapy"
+    ]
+  },
+  "PMC8858545": {
+    "title": "Decreased in vivo glutamate/GABA ratio correlates with the social behavior deficit in a mouse model of autism spectrum disorder.",
+    "topics": [
+      "mouse-social-behavior"
+    ]
+  },
+  "PMC8877238": {
+    "title": "The Effect of Liposomal Diallyl Disulfide and Oxaliplatin on Proliferation of Colorectal Cancer Cells: In Vitro and In Silico Analysis.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC8885473": {
+    "title": "OXA-CuS@UiO-66-NH(2) as a drug delivery system for Oxaliplatin to colorectal cancer cells.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC8905313": {
+    "title": "Overexpression of ABCB1 Associated With the Resistance to the KRAS-G12C Specific Inhibitor ARS-1620 in Cancer Cells.",
+    "topics": [
+      "cancer-targeted-therapy"
+    ]
+  },
+  "PMC9019443": {
+    "title": "Long Noncoding RNA CBR3-AS1 Promotes Stem-like Properties and Oxaliplatin Resistance of Colorectal Cancer by Sponging miR-145-5p.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC9093077": {
+    "title": "Neuroligins in neurodevelopmental conditions: how mouse models of de novo mutations can help us link synaptic function to social behavior.",
+    "topics": [
+      "mouse-social-behavior"
+    ]
+  },
+  "PMC9101554": {
+    "title": "Effect of Long-Term Supplementation with Acetic Acid on the Skeletal Muscle of Aging Sprague Dawley Rats.",
+    "topics": [
+      "skeletal-muscle-ageing"
+    ]
+  },
+  "PMC9137670": {
+    "title": "Taurine Administration Counteracts Aging-Associated Impingement of Skeletal Muscle Regeneration by Reducing Inflammation and Oxidative Stress.",
+    "topics": [
+      "skeletal-muscle-ageing"
+    ]
+  },
+  "PMC9162912": {
+    "title": "Genome-wide characterization of RNA editing highlights roles of high editing events of glutamatergic synapse during mouse retinal development.",
+    "topics": [
+      "retinal-development"
+    ]
+  },
+  "PMC9169372": {
+    "title": "Targeting type Iγ phosphatidylinositol phosphate kinase overcomes oxaliplatin resistance in colorectal cancer.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC9174226": {
+    "title": "Peritoneal metastases from colorectal cancer belong to Consensus Molecular Subtype 4 and are sensitised to oxaliplatin by inhibiting reducing capacity.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC9263107": {
+    "title": "HOTAIR/miR-1277-5p/ZEB1 axis mediates hypoxia-induced oxaliplatin resistance via regulating epithelial-mesenchymal transition in colorectal cancer.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC9281591": {
+    "title": "Tanshinone IIA reverses oxaliplatin resistance in colorectal cancer through microRNA-30b-5p/AVEN axis.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC9284769": {
+    "title": "Study protocol of a single-arm phase 2 study evaluating the preventive effect of topical hydrocortisone for capecitabine-induced hand-foot syndrome in colorectal cancer patients receiving adjuvant chemotherapy with capecitabine plus oxaliplatin (T-CRACC study).",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC9356493": {
+    "title": "The role of the aging microenvironment on the fate of PDGFRβ lineage cells in skeletal muscle repair.",
+    "topics": [
+      "skeletal-muscle-ageing"
+    ]
+  },
+  "PMC9360398": {
+    "title": "RNA editing facilitates the enhanced production of neoantigens during the simultaneous administration of oxaliplatin and radiotherapy in colorectal cancer.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC9363495": {
+    "title": "Transcriptomic analysis in the striatum reveals the involvement of Nurr1 in the social behavior of prenatally valproic acid-exposed male mice.",
+    "topics": [
+      "mouse-social-behavior"
+    ]
+  },
+  "PMC9407208": {
+    "title": "Ablation of Ghrelin Receptor Mitigates the Metabolic Decline of Aging Skeletal Muscle.",
+    "topics": [
+      "skeletal-muscle-ageing"
+    ]
+  },
+  "PMC9409896": {
+    "title": "Corneal Nerve Changes Observed by In Vivo Confocal Microscopy in Patients Receiving Oxaliplatin for Colorectal Cancer: The COCO Study.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC9437170": {
+    "title": "Cytotoxicity of combinations of the pan-KRAS SOS1 inhibitor BAY-293 against pancreatic cancer cell lines.",
+    "topics": [
+      "cancer-targeted-therapy"
+    ]
+  },
+  "PMC9458670": {
+    "title": "Microglia involvement in sex-dependent behaviors and schizophrenia occurrence in offspring with maternal dexamethasone exposure.",
+    "topics": [
+      "mouse-neurodevelopment"
+    ]
+  },
+  "PMC9503614": {
+    "title": "Construction and Validation of an Oxaliplatin-Resistant Gene Signature in Colorectal Cancer Patients Who Underwent Chemotherapy.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC9512760": {
+    "title": "Modeling receptor flexibility in the structure-based design of KRAS(G12C) inhibitors.",
+    "topics": [
+      "cancer-targeted-therapy"
+    ]
+  },
+  "PMC9524910": {
+    "title": "A new mutation c.685G>A:p.E229K in the KCNJ11 gene: A case report of maturity-onset diabetes of the young13.",
+    "topics": [
+      "genetic-diabetes"
+    ]
+  },
+  "PMC9570008": {
+    "title": "Hyperbaric Oxygen Therapy Alleviates Social Behavior Dysfunction and Neuroinflammation in a Mouse Model for Autism Spectrum Disorders.",
+    "topics": [
+      "mouse-social-behavior"
+    ]
+  },
+  "PMC9687437": {
+    "title": "Role of AMPK in Regulation of Oxaliplatin-Resistant Human Colorectal Cancer.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC9692243": {
+    "title": "Dihydrotanshinone I Inhibits the Proliferation and Growth of Oxaliplatin-Resistant Human HCT116 Colorectal Cancer Cells.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC9716322": {
+    "title": "CUL4B increases platinum-based drug resistance in colorectal cancer through EMT: A study in its mechanism.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC9916902": {
+    "title": "Association of High LAT1 Expression with Poor Prognosis and Recurrence in Colorectal Cancer Patients Treated with Oxaliplatin-Based Adjuvant Chemotherapy.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC9965239": {
+    "title": "Inflammation-Related Signature Profile Expression as a Poor Prognosis Marker after Oxaliplatin Treatment in Colorectal Cancer.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC9969589": {
+    "title": "Platycodin D confers oxaliplatin Resistance in Colorectal Cancer by activating the LATS2/YAP1 axis of the hippo signaling pathway.",
+    "topics": [
+      "colorectal-treatment-resistance"
+    ]
+  },
+  "PMC9983273": {
+    "title": "Selenite as a dual apoptotic and ferroptotic agent synergizes with EGFR and KRAS inhibitors with epigenetic interference.",
+    "topics": [
+      "cancer-targeted-therapy"
+    ]
+  }
+}

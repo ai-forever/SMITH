@@ -1,0 +1,47 @@
+{
+  "include_query_ids": [
+    "litqa2_10",
+    "litqa2_102",
+    "litqa2_132",
+    "litqa2_135",
+    "litqa2_14",
+    "litqa2_177",
+    "litqa2_197",
+    "litqa2_77"
+  ],
+  "corpus_variant": "pmc-large-reviewed-topical-2022-2024-pilot",
+  "corpus_revision": "4cc72d8582650e206f1daedcc574aa5c72c705a6",
+  "corpus_date_basis": "electronic_publication",
+  "id_namespace": "pmcid",
+  "representation": "full_text",
+  "inserted_before": "2024-10-17",
+  "qrel_crosswalk": {
+    "269313857": "PMC11062927",
+    "225056876": "PMC9438555",
+    "269613048": "PMC11098102",
+    "269624139": "PMC11077751",
+    "256702108": "PMC9918738",
+    "267721642": "PMC10954967",
+    "259002354": "PMC10322706"
+  },
+  "corpus_selection": {
+    "method": "NCBI PMC metadata title searches, electronic publication window, subject screen and source-license screen",
+    "catalog_sha256": "0d84ab1d2a1239566e0820dd6bbe8e3fa24c752de0dcc066ec69579e52c8574c",
+    "qrel_metadata_sha256": "7c452d7c0c194c2891992c37af30721c8a122dd3889ec73fea492b9c67e1d942",
+    "topics": [
+      "cancer-targeted-therapy",
+      "colorectal-treatment-resistance",
+      "genetic-diabetes",
+      "mouse-neurodevelopment",
+      "mouse-social-behavior",
+      "retinal-development",
+      "skeletal-muscle-ageing"
+    ],
+    "approved_metadata_candidates": 583,
+    "excluded_candidate_counts": {
+      "not_in_snapshot": 479,
+      "snapshot_publication_date_excluded": 4,
+      "title_changed_since_metadata_review": 1
+    }
+  }
+}

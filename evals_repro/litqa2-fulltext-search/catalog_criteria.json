@@ -1,0 +1,36 @@
+{
+  "bibliographic_source": "NCBI E-utilities, PMC ESearch and ESummary",
+  "topical_searches": {
+    "cancer-targeted-therapy": "(KRAS[Title] AND (inhibitor[Title] OR inhibitors[Title] OR inhibition[Title])) AND 2020/01/01:2024/10/16[Publication Date]",
+    "colorectal-treatment-resistance": "(\"colorectal cancer\"[Title] AND (platinum[Title] OR oxaliplatin[Title])) AND 2020/01/01:2024/10/16[Publication Date]",
+    "genetic-diabetes": "(diabetes[Title] AND (monogenic[Title] OR mutation[Title] OR genetic[Title]) AND (KCNJ11[Title] OR Kir6.2[Title] OR potassium[Title] OR neonatal[Title])) AND 2020/01/01:2024/10/16[Publication Date]",
+    "mouse-neurodevelopment": "((microglia[Title] OR microglial[Title]) AND (prenatal[Title] OR postnatal[Title] OR perinatal[Title] OR maternal[Title])) AND 2020/01/01:2024/10/16[Publication Date]",
+    "mouse-social-behavior": "((mouse[Title] OR mice[Title] OR murine[Title]) AND (\"social behavior\"[Title] OR \"social behaviour\"[Title] OR \"social investigation\"[Title])) AND 2020/01/01:2024/10/16[Publication Date]",
+    "retinal-development": "((retina[Title] OR retinal[Title]) AND (development[Title] OR maturation[Title]) AND (transcript[Title] OR translational[Title] OR splicing[Title] OR editing[Title] OR sequencing[Title])) AND 2020/01/01:2024/10/16[Publication Date]",
+    "skeletal-muscle-ageing": "(\"skeletal muscle\"[Title] AND (ageing[Title] OR aging[Title])) AND 2020/01/01:2024/10/16[Publication Date]"
+  },
+  "topic_hits_before_filtering": {
+    "cancer-targeted-therapy": 300,
+    "colorectal-treatment-resistance": 261,
+    "genetic-diabetes": 35,
+    "mouse-neurodevelopment": 68,
+    "mouse-social-behavior": 74,
+    "retinal-development": 8,
+    "skeletal-muscle-ageing": 215
+  },
+  "candidate_publication_window": "2022 to 2024-10-16 inclusive",
+  "snapshot_license_allowlist": [
+    "CC BY",
+    "CC BY-SA",
+    "CC0",
+    "CC BY 4.0",
+    "CC BY-SA 4.0"
+  ],
+  "approved_bibliographic_candidates": 583,
+  "final_paper_count": 99,
+  "paper_licenses": {
+    "CC BY": 98,
+    "CC0": 1
+  },
+  "coverage": 1
+}

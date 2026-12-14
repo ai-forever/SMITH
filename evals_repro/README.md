@@ -14,6 +14,7 @@ commands from the repository root in Python 3.11 or 3.12.
 | [DeepScholar-Bench](deepscholar-bench/README.md) | Screened arXiv subset | Partial reference sets |
 | [ScholarQA-CS2](scholarqa-cs2/README.md) | Legacy development pilot | Frozen necessary facts |
 | [ResearchQA](researchqa/README.md) | Pre-2022 atmospheric-science corpus pilot | Frozen necessary facts |
+| [LitQA2-FullText-Search](litqa2-fulltext-search/README.md) | Screened PMC full-text pilot | One gold paper per question |
 
 ## Setup
 
