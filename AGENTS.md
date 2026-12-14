@@ -145,7 +145,7 @@ content, assistant tool calls, and the `tool_call_id` on tool-result messages.
 Keep tool-call IDs unchanged between the assistant request and corresponding
 tool result.
 
-For [SMITH-v1](https://huggingface.co/ai-forever/SMITH-Exp/tree/v1), serve the Hugging Face checkpoint at
+For [SMITH-v1](https://huggingface.co/ai-forever/SMITH-v1/tree/v1), serve the Hugging Face checkpoint at
 revision `v1` and use the IDs-only configuration below. Follow its model card
 for the chat template and tool parser. The [Exp checkpoint](https://huggingface.co/ai-forever/SMITH-Exp/tree/exp) uses the
 [`exp` harness tag](https://github.com/ai-forever/SMITH/tree/exp).
@@ -156,12 +156,12 @@ search budget at each turn. Changes to prompts, tools, parsing, or stopping logi
 can affect retrieval quality.
 
 For vLLM, use the checkpoint's
-[`gigachat3_guided_decoding.py`](https://huggingface.co/ai-forever/SMITH-Exp/blob/v1/gigachat3_guided_decoding.py)
+[`gigachat3_guided_decoding.py`](https://huggingface.co/ai-forever/SMITH-v1/blob/v1/gigachat3_guided_decoding.py)
 plugin with the supplied
-[`chat_template.jinja`](https://huggingface.co/ai-forever/SMITH-Exp/blob/v1/chat_template.jinja).
+[`chat_template.jinja`](https://huggingface.co/ai-forever/SMITH-v1/blob/v1/chat_template.jinja).
 The plugin integrates with the GigaChat 3 tool parser and constrains tool-call
 structure so the harness can reliably parse both actions. See the
-[serving example](https://huggingface.co/ai-forever/SMITH-Exp/blob/v1/README.md#vllm).
+[serving example](https://huggingface.co/ai-forever/SMITH-v1/blob/v1/README.md#vllm).
 
 ## Run the agent loop
 
@@ -172,7 +172,7 @@ config = HarnessConfig(final_response_strategy="custom_tool_strategy_corpus_ids_
 
 agent = RetrieverAgent(
     config=config,
-    llm=AgentModel(openai_client, "ai-forever/SMITH-Exp", config),
+    llm=AgentModel(openai_client, "ai-forever/SMITH-v1", config),
     search=DenseSearch(embedder, index, corpus),
 )
 

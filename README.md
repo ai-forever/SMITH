@@ -10,7 +10,7 @@
 
 ## News
 
-🔥 2026-11-28: **SMITH-v1** ([model weights](https://huggingface.co/ai-forever/SMITH-Exp/tree/v1) · [harness](https://github.com/ai-forever/SMITH/tree/v1)) updates the retrieval checkpoint. Standalone Agent Recall@10 rose by 14.13 percentage points on BrowseComp-Plus and 7.75 points on TRuST on the shared evaluation cohorts. See [Metrics](#metrics) for standalone and routed retrieval results.
+🔥 2026-11-28: **SMITH-v1** ([model weights](https://huggingface.co/ai-forever/SMITH-v1/tree/v1) · [harness](https://github.com/ai-forever/SMITH/tree/v1)) updates the retrieval checkpoint. Standalone Agent Recall@10 rose by 14.13 percentage points on BrowseComp-Plus and 7.75 points on TRuST on the shared evaluation cohorts. See [Metrics](#metrics) for standalone and routed retrieval results.
 
 🎯 2026-09-17: **SMITH-Exp** ([model weights](https://huggingface.co/ai-forever/SMITH-Exp/tree/exp) · [harness](https://github.com/ai-forever/SMITH/tree/exp)) was released on R&D Day.
 
@@ -51,7 +51,7 @@ We report Recall@10 (%) across six benchmarks:
 
 See [AGENTS.md](AGENTS.md) to integrate the harness with your search backend and model server. Use the [FRIDA-Decisions router](decisions_router/) to route retrieval between SMITH-v1 and a main agent.
 
-For model weights, serving dependencies, and Transformers and vLLM examples, see [Usage in the Hugging Face model card](https://huggingface.co/ai-forever/SMITH-Exp/blob/v1/README.md#usage).
+For model weights, serving dependencies, and Transformers and vLLM examples, see [Usage in the Hugging Face model card](https://huggingface.co/ai-forever/SMITH-v1/blob/v1/README.md#usage).
 
 When pairing SMITH-v1 with the main agent, we recommend serving the compact mixture-of-experts model on the same GPU as the embedder when memory permits. In the example below, the main agent runs on eight H100s. A separate 80 GB H100 hosts Qwen3-Embedding-4B, SMITH-v1, and the router, with 31.2 GiB allocated to SMITH-v1 including its KV cache.
 
