@@ -6,7 +6,7 @@
 
 **SMITH-v1** is based on [**GigaChat 3.1 Lightning**](https://huggingface.co/ai-sage/GigaChat3.1-10B-A1.8B-bf16), a mixture-of-experts model with 10B total parameters and 1.8B active parameters. The BF16 serving configuration allocates **31.2 GiB of GPU memory** for a maximum context of **262,144 tokens**, including the KV cache.
 
-**NOTE:** Use SMITH with the [official SMITH harness](https://github.com/ai-forever/SMITH/tree/main) for the matching release, as performance is not guaranteed with other integrations.
+**NOTE:** recommended to use SMITH with the native [SMITH harness](https://github.com/ai-forever/SMITH/tree/main). Performance is not guaranteed for other harnesses.
 
 ## News
 
