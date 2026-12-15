@@ -14,7 +14,7 @@ def read_jsonl(path):
             yield json.loads(line)
 
 
-def passages(rows, tokenizer, settings):
+def passages(rows):
     seen = set()
     for row in rows:
         doc_id = row.get("id", row.get("paper_id"))
@@ -23,25 +23,7 @@ def passages(rows, tokenizer, settings):
         seen.add(doc_id)
         title, text = row.get("title", ""), row["text"]
         parent_id = row.get("parent_id", doc_id)
-        if settings["passage_mode"] == "rows":
-            yield {"id": doc_id, "paper_id": parent_id, "title": title, "text": text}, row.get("embedding_text", text)
-            continue
-        if settings["passage_mode"] != "science":
-            raise ValueError(f"Unknown passage mode: {settings['passage_mode']}")
-        title = " ".join(title.split()).replace('"', "'")
-        title_tokens = len(tokenizer(title, add_special_tokens=False)["input_ids"])
-        budget = settings["max_tokens"] - title_tokens - 8
-        overlap = settings["overlap_tokens"]
-        if budget <= overlap or overlap < 0:
-            raise ValueError(f"Invalid chunk budget for {doc_id}")
-        spans = tokenizer(text, add_special_tokens=False, return_offsets_mapping=True, verbose=False)["offset_mapping"]
-        for start in range(0, len(spans), budget - overlap):
-            end = min(start + budget, len(spans))
-            body = text[spans[start][0]:spans[end - 1][1]].strip()
-            contents = f'"{title}"\n{body}'
-            yield {"paper_id": parent_id, "title": title, "text": body, "contents": contents}, " ".join(contents.split())
-            if end == len(spans):
-                break
+        yield {"id": doc_id, "paper_id": parent_id, "title": title, "text": text}, row.get("embedding_text", text)
 
 
 def build_index(config, corpus, output, batch_size, device):
@@ -53,6 +35,8 @@ def build_index(config, corpus, output, batch_size, device):
     settings = json.loads(config.read_text(encoding="utf-8"))["index"]
     if settings.get("released_vectors"):
         raise ValueError("This configuration uses published vectors. Follow its README.")
+    if settings["passage_mode"] != "rows":
+        raise ValueError(f"Unknown passage mode: {settings['passage_mode']}")
     source = {"revision": settings["revision"]}
     dtype = torch.bfloat16 if device.startswith("cuda") else torch.float32
     if settings.get("backend") == "sentence_transformers":
@@ -61,7 +45,6 @@ def build_index(config, corpus, output, batch_size, device):
         model = SentenceTransformer(settings["model"], device=device, **source)
         model.max_seq_length = settings["max_tokens"]
         dtype = next(model.parameters()).dtype
-        tokenizer = model.tokenizer
 
         def encode_batch(texts):
             return model.encode(texts, batch_size=len(texts), normalize_embeddings=True,
@@ -98,8 +81,7 @@ def build_index(config, corpus, output, batch_size, device):
             return index
 
         with (stage / "passages.jsonl").open("w", encoding="utf-8") as file:
-            for row, text in passages(read_jsonl(corpus), tokenizer, settings):
-                row.setdefault("id", f"passage_{count}")
+            for row, text in passages(read_jsonl(corpus)):
                 file.write(json.dumps(row, ensure_ascii=False) + "\n")
                 batch.append(text)
                 count += 1

@@ -311,8 +311,7 @@ Search-query overflow is controlled only by `config.max_search_query_chars`.
 From the repository root, choose a benchmark in the
 [evaluation recipes](evals_repro/README.md) and follow its README with the
 pinned dataset and model revisions in `config.json`. Run the preparation
-script to produce the questions, corpus and qrels or frozen fact labels.
+script to produce the questions, corpus and qrels.
 Build or import the index as directed, then run the harness with the recipe's
 search settings. Keep the labels out of the model inputs. Score the final
-citations at Recall@10 against the qrels, or follow the recipe's blinded
-judging instructions for fact-based evaluations.
+citations at Recall@10 against the qrels.
