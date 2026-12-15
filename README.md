@@ -50,29 +50,6 @@ for the pinned data, index setup, and scoring instructions.
 
 \*\* FRIDA-Decisions routes a question to SMITH-v1 when its “yes” probability is 0.75 or lower, and to DeepSeek otherwise. Percentages in parentheses show the share of questions routed to SMITH-v1. In the Average column, Recall@10 weights the six datasets equally, while the routing share counts all 2,383 questions equally (1,054 routed to SMITH-v1).
 
-### AI4Science
-
-Both models searched the same frozen corpus for each benchmark using
-Qwen3-Embedding-8B. These results cover the screened cohorts and corpus
-variants listed in the [reproduction recipes](https://github.com/ai-forever/SMITH/tree/codex/evals-repro/evals_repro).
-
-| Benchmark | Metric | Questions scored | SMITH-v1 | DeepSeek V4.1 Flash-1214 |
-| --- | --- | ---: | ---: | ---: |
-| DeepScholar-Bench | Partial-reference Recall@10 | 57 | 17.91% | 29.51% |
-| PaperFindingBench (specific papers) | Recall@10 | 32 | 12.50% | 16.67% |
-| PaperFindingBench (metadata) | Recall@10 | 35 | 0.86% | 1.12% |
-| PaperFindingBench (semantic search) | Known-reference Recall@10 | 11 | 9.09% | 9.09% |
-| PaperFindingBench (semantic search) | Terra criterion recall | 59 | 63.08% | 79.41% |
-| LitQA2-FullText-Search | Recall@10 | 8 | 12.50% | 12.50% |
-| ScholarQA-CS2 | Terra fact recall | 6 | 75.00% | 62.50% |
-| ResearchQA | Terra fact recall | 5 | 49.05% | 40.71% |
-
-Document Recall@10 includes gold papers absent from the corpus. PaperFindingBench
-contained 19 of 832 labeled question–paper pairs, and the LitQA2 corpus contained
-the gold paper for one of eight questions. Terra criterion recall measures
-support from one returned paper. Terra fact recall measures support for
-necessary facts in the passages the agent saw.
-
 ## Usage
 
 See [AGENTS.md](AGENTS.md) to integrate the harness with your search backend and model server. Use the [FRIDA-Decisions router](decisions_router/) to route retrieval between SMITH-v1 and a main agent.
