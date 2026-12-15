@@ -31,6 +31,9 @@ We report Recall@10 (%) across six benchmarks:
 
 ## Metrics
 
+For the public benchmarks, see [Reproducing evaluation results](AGENTS.md#reproducing-evaluation-results)
+for the pinned data, index setup, and scoring instructions.
+
 | Model | Average | BrowseComp-Plus (full 830) | TRuST (full 324) | MuSiQue (strat 300) | DRAGON (hard 100) | Internal bench | RUMBA (hard 157) |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | DeepSeek V4.1 Flash | 68.1 | 65.4 | 46.3 | 77.1 | 61.5 | 67.3 | 90.8 |
@@ -65,11 +68,6 @@ When pairing SMITH-v1 with the main agent, we recommend serving the compact mixt
 - Artemiy Slepov ([GitHub](https://github.com/necoarcreator))
 - Anastasia Goroshuk ([GitHub](https://github.com/agoroschuk))
 - Artem Snegirev ([GitHub](https://github.com/artemsnegirev))
-
-## Evaluation recipes
-
-See [evaluation reproduction](evals_repro/README.md) for pinned benchmark sources,
-index preparation and relevance labels.
 
 ## License
 
