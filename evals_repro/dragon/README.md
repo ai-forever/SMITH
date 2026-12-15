@@ -30,5 +30,5 @@ text IDs in both tool results and final citations.
 The paired retrieval protocol used the v4.3 prompt with corpus-ID-only
 answers, at most six searches and ten hits per search. For each query, score
 the first ten final cited IDs against the gold public IDs. Report macro
-Recall@10 and MRR@10 over the 100 frozen queries, with empty rankings
+Recall@10 over the 100 frozen queries, with empty rankings
 contributing zero.

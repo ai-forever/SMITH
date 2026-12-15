@@ -22,15 +22,18 @@ This corpus uses a public metadata and abstract mirror of the November 3, 2026 S
 
 Use this checkout's search harness with the model and agent settings pinned in [config.json](config.json). Use the same Qwen3-Embedding-8B revision and query prefix as the index. The experiment uses the v4.3 prompt, the `search_index` tool and the citations-only `answer` tool. Allow 25 searches with up to 10 passages per search and keep the remaining budget out of the model's messages. Apply the ten-citation cap for serving backends that support the constraint. Record the ranked answer citations and model-visible search passages. [SMITH harness integration](../../AGENTS.md)
 
-For labeled questions, discard final citations to passages absent from the model's search observations. Map the remaining passages to paper IDs and de-duplicate papers in citation order. Compute macro recall@5 and recall@10 within each label subset. Use all originally labeled papers in each denominator, including absent papers. The semantic subset's document labels are partial. Across all label subsets, 19 of 832 gold query–paper pairs are reachable in the screen and 737 are absent from the source mirror. Treat document results as a comparison on this corpus, with a low recall ceiling.
+For labeled questions, discard final citations to passages absent from the model's search observations. Map the remaining passages to paper IDs and de-duplicate papers in citation order. Compute macro Recall@10 within each label subset. Use all originally labeled papers in each denominator, including absent papers. The semantic subset's document labels are partial. Across all label subsets, 19 of 832 gold query–paper pairs are reachable in the screen and 737 are absent from the source mirror. Treat document results as a comparison on this corpus, with a low recall ceiling.
 
-For the 59 semantic questions, freeze the positive relevance criteria from the pinned task rubric before viewing traces. Give the masked gpt-6.1-terra judge the question, criteria, and exact observed text behind the first ten final passage citations, grouped by paper ID. Ask it to identify the single paper supporting the largest number of criteria and break ties in citation order. A criterion counts only when the cited passages from that paper jointly establish every material detail. Average the supported fraction per question and report the fraction of questions with all criteria supported. A failed trace or a prediction without eligible cited evidence contributes zero. This measure scores relevance evidence of returned papers. AstaBench's official adjusted F1 uses its own relevance grader and estimates the total number of relevant documents.
+For the 59 semantic questions, freeze the positive relevance criteria from the pinned task rubric before viewing traces. Give the masked gpt-6.1-terra judge the question, criteria, and exact observed text behind the first ten final passage citations, grouped by paper ID. Ask it to identify the single paper supporting the largest number of criteria and break ties in citation order. A criterion counts only when the cited passages from that paper jointly establish every material detail. Average the supported fraction per question. A failed trace or a prediction without eligible cited evidence contributes zero. This measure scores relevance evidence of returned papers. AstaBench's official adjusted F1 uses its own relevance grader and estimates the total number of relevant documents.
 
 ## Results
 
-| Model | Specific recall@5 / @10 | Metadata recall@5 / @10 | Semantic known-reference recall@5 / @10 | Semantic criterion recall | All semantic criteria supported | Failed traces (126) | Failed semantic traces (59) |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| SMITH-v1 | 12.50% / 12.50% | 0.86% / 0.86% | 9.09% / 9.09% | 63.08% | 47.46% | 17 | 12 |
-| DeepSeek-V4.1-Flash-1214 | 16.67% / 16.67% | 1.12% / 1.12% | 9.09% / 9.09% | 79.41% | 55.93% | 14 | 0 |
+| Model | Specific-paper Recall@10 | Metadata Recall@10 | Semantic known-reference Recall@10 |
+| --- | ---: | ---: | ---: |
+| SMITH-v1 | 12.50% | 0.86% | 9.09% |
+| DeepSeek-V4.1-Flash-1214 | 16.67% | 1.12% | 9.09% |
 
-Document results use the final ranking after visible-citation validation. Semantic criteria use the first ten final passage citations.
+On the 59 semantic questions, Terra criterion recall from the first ten final
+passage citations was 63.08% for SMITH-v1 and 79.41% for DeepSeek. Across all
+126 questions, SMITH-v1 had 17 failed traces and DeepSeek had 14. The semantic
+subset accounted for 12 of SMITH-v1's failures.

@@ -59,7 +59,7 @@
   },
   "scoring": {
     "primary": "macro_paper_recall_at_10",
-    "cutoffs": [5, 10, 30],
+    "cutoffs": [10],
     "cited_passage_cap": 10,
     "only_credit_observed_passages": true,
     "keep_unreachable_qrels": true

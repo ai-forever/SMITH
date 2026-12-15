@@ -19,11 +19,11 @@ The corpus comes from a pinned, independently collected arXiv metadata snapshot.
 
 ## Score
 
-The 58-question cohort includes 57 questions with partial reference labels. There are 685 labeled question-paper pairs and 640 of them are present in the frozen corpus. Keep all labeled pairs in the denominator, including the 45 pairs whose paper is absent. Leave the unlabeled question out of the macro average. For each rank cutoff, map valid retrieved passage IDs from the final answer to paper IDs, de-duplicate papers in citation order and divide the number of matching labels by the number of gold references.
+The 58-question cohort includes 57 questions with partial reference labels. There are 685 labeled question-paper pairs and 640 of them are present in the frozen corpus. Keep all labeled pairs in the denominator, including the 45 pairs whose paper is absent. Leave the unlabeled question out of the macro average. For Recall@10, map valid retrieved passage IDs from the final answer to paper IDs and de-duplicate in citation order. Divide the number of matches among the first ten papers by the number of gold references.
 
-| Model | Partial reference recall@5 | Partial reference recall@10 |
-| --- | ---: | ---: |
-| SMITH-Exp v1 | 13.47% | 17.91% |
-| DeepSeek-V4.1-Flash-1214 | 21.09% | 29.51% |
+| Model | Partial reference Recall@10 |
+| --- | ---: |
+| SMITH-v1 | 17.91% |
+| DeepSeek-V4.1-Flash-1214 | 29.51% |
 
 These scores measure the screened, abstract-only experiment on a fixed corpus. The upstream leaderboard uses a broader open-web setting.

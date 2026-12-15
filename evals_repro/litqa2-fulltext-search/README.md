@@ -45,24 +45,21 @@ the SMITH v4.3 prompt with the citations-only answer tool. It can call
 `search_index` at most 25 times, with up to 10 passages visible per call and
 no remaining-step count.
 
-Ordered final citations identify passages. For paper recall, keep only
-citations to tool-observed passages, map passage IDs to papers, retain the first
-occurrence of each paper, and check if the single qrel appears within the
-requested cutoff. Average across all eight questions and score failed traces
-as zero. When reporting the ten-citation sensitivity, first take the first ten
-final passage citations, then apply the same paper mapping. Report the paper
-reachability ceiling and compute the reachable-only diagnostic over questions
-whose gold is in the index. The primary metric is macro paper recall@10.
-PMC pilot recall@30 is reported in the AIJ operating regime.
+For Recall@10, keep citations to tool-observed passages, map passage IDs to
+papers, and retain the first occurrence of each paper. Check whether the gold
+paper appears among the first ten papers. Average across all eight questions
+and score failed traces as zero.
 
 ## Observed results
 
-The frozen panel contains 99 papers. One target is reachable across the eight questions, so macro paper recall has a ceiling of 12.5%. The reachable-only diagnostic has a denominator of one. Recall@30 uses the AIJ tool traces.
+The frozen panel contains 99 papers. One target is reachable across the eight
+questions, so macro paper Recall@10 has a ceiling of 12.5%. Both models found
+that target and completed all eight traces.
 
-| Model | Recall@5 | Recall@10 | Recall@30 | Recall@10 with 10-citation cap | Reachable-only recall@10 | Traces above citation cap | Failed traces |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| SMITH-v1 | 12.5% | 12.5% | 12.5% | 12.5% | 100.0% | 0.0% | 0 |
-| DeepSeek-V4.1-Flash-1214 | 12.5% | 12.5% | 12.5% | 12.5% | 100.0% | 0.0% | 0 |
+| Model | Paper Recall@10 |
+| --- | ---: |
+| SMITH-v1 | 12.5% |
+| DeepSeek-V4.1-Flash-1214 | 12.5% |
 
 ## Sources
 
